@@ -163,6 +163,7 @@
         <field>label_hours</field>
         <field>label_minutes</field>
         <field>label_seconds</field>
+        <field type="Countdown expiration message" editor_type="VISUAL">message_after_expire</field>
         <field key_of="expire_redirect_url">url</field>
       </fields>
     </widget>
@@ -189,6 +190,7 @@
       </fields-in-item>
       <fields-in-item items_of="table_body_items">
         <field>table_col_title</field>
+        <field type="Table editor cell" editor_type="VISUAL">table_col_editor</field>
       </fields-in-item>
     </widget>
     <widget name="stratum-vertical-timeline">

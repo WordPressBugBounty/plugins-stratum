@@ -3,9 +3,9 @@ Contributors: MotoPress
 Donate link: https://motopress.com/
 Tags: elementor, elementor addons, elementor plugins, elementor widgets, elementor extras, elementor essential addons, page builder, accordion, google map, slider, tabs, instagram, timeline, lottie, countdown, table
 Requires at least: 5.0
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 5.6
-Stable tag: 1.6.2
+Stable tag: 1.6.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -92,6 +92,8 @@ Want to create a content-rich site navigation menu with Elementor widgets? The S
 
 MotoPress is a trusted WordPress developer with over 10 years of experience in creating WordPress tools for content building, including popular [WordPress Booking Plugins](https://motopress.com/products/category/wordpress-booking-plugins/).
 
+Stratum is compatible with WPML for translating Elementor widget content. See [Stratum’s WPML compatibility listing](https://wpml.org/plugin/stratum/) for details.
+
 == Copyright ==
 
 Stratum, Copyright (C) 2020, MotoPress https://motopress.com/
@@ -113,6 +115,9 @@ Stratum plugin is distributed under the terms of the GNU GPL.
 3. Find Stratum widgets in Elementor.
 
 == Changelog ==
+
+= 1.6.3, Dec 2 2026 =
+* Fixed WPML translation of Table body cells and Countdown expiration messages.
 
 = 1.6.2, Dec 19 2025 =
 * Security: Enhanced permission checks when connecting to Instagram.

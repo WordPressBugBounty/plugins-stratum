@@ -174,6 +174,11 @@ class Admin_Page {
 
 <!-- start markdowntohtml.com -->
 
+<p>= 1.6.3, Dec 2 2026 =</p>
+<ul>
+<li>Fixed WPML translation of Table body cells and Countdown expiration messages.</li>
+</ul>
+
 <p>= 1.6.2, Dec 19 2025 =</p>
 <ul>
 <li>Security: Enhanced permission checks when connecting to Instagram.</li>
